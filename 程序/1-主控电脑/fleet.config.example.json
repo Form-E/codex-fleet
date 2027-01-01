@@ -1,0 +1,35 @@
+{
+  "projectRepo": "",
+  "masterRoot": "C:/codex-fleet-master",
+  "remoteRoot": "C:/codex-fleet",
+  "sshKey": "~/.ssh/codex_fleet_ed25519",
+  "master": {
+    "computer": "",
+    "host": "",
+    "user": ""
+  },
+  "workers": [],
+  "reviewer": {
+    "name": "review",
+    "enabled": false,
+    "host": "",
+    "user": "",
+    "port": 22
+  },
+  "codexCommand": "codex",
+  "codexExecArgs": [
+    "exec",
+    "--sandbox",
+    "workspace-write",
+    "--skip-git-repo-check"
+  ],
+  "claudeCommand": "claude",
+  "claudeArgs": [
+    "-p",
+    "--allowedTools",
+    "Read,Grep,Glob"
+  ],
+  "taskTimeoutMinutes": 60,
+  "reviewTimeoutMinutes": 20,
+  "reviewDefault": ""
+}

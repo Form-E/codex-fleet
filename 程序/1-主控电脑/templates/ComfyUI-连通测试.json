@@ -1,0 +1,21 @@
+{
+  "2": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "filename_prefix": "FleetQA/color"
+    },
+    "class_type": "SaveImage"
+  },
+  "1": {
+    "inputs": {
+      "batch_size": 2,
+      "color": 87623,
+      "width": 128,
+      "height": 80
+    },
+    "class_type": "EmptyImage"
+  }
+}
